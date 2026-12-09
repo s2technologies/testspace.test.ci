@@ -1,1 +1,1 @@
-100.23.167.214 http://s2.f5cd01a1-7108-4fd5-8aba-2b6a9577a3a2.stridespace.com
+54.209.245.110 https://s2testorg.stridespace.com
