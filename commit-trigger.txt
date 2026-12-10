@@ -1,1 +1,1 @@
-44.245.154.139 http://s2.b40b0fe2-30dc-42d2-a330-bda524ad71da.stridespace.com
+54.209.245.110 https://s2testorg.stridespace.com
