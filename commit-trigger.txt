@@ -1,1 +1,1 @@
-54.201.252.172 http://s2.0cf289b9-2d61-4ddc-b1e0-c980d61d7eba.stridespace.com
+54.209.245.110 https://s2testorg.stridespace.com
